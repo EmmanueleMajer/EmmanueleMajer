@@ -67,7 +67,8 @@ My focus is not simply to deploy a tool. It is to define what it should protect,
 
 ### Competition experience
 
-- **WorldSkills Portugal 2024 — Rapid Prototyping**, national competitor representing CEFP Braga ([official national championship handbook, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). This reflects participation, not a claim of national ranking or medal.
+- **WorldSkills Portugal 2024 — Rapid Prototyping**, national competitor representing CEFP Braga ([official national championship handbook, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). My reported results: **2nd place in the regional competition and 6th place nationally (top ten)**.
+- **Agrotec fair:** participation alongside LikeWise Pro and Capgemini (self-reported participation; no formal affiliation implied).
 
 ## Selected public work
 

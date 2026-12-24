@@ -67,7 +67,8 @@ Il mio obiettivo non è semplicemente installare uno strumento. È definire ciò
 
 ### Esperienza agonistica professionale
 
-- **WorldSkills Portugal 2024 — Prototipazione rapida**, partecipazione alla competizione nazionale in rappresentanza del CEFP Braga ([manuale ufficiale del campionato, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). Si attesta la partecipazione, non una posizione in classifica o medaglia nazionale.
+- **WorldSkills Portugal 2024 — Prototipazione rapida**, partecipazione alla competizione nazionale in rappresentanza del CEFP Braga ([manuale ufficiale del campionato, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). Risultati da me dichiarati: **2º posto nella fase regionale e 6º posto nella fase nazionale (tra i primi dieci)**.
+- **Fiera Agrotec:** partecipazione insieme a LikeWise Pro e Capgemini (partecipazione da me dichiarata, senza implicare affiliazione istituzionale).
 
 ## Progetti pubblici selezionati
 
