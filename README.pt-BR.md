@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.svg">
-    <img src="./assets/banner.svg" alt="Emmanuele Majer — engenharia de cibersegurança. Construir com segurança, defender com critério." width="100%">
+    <img src="./assets/banner.svg" alt="Emmanuele Majer — Especialista em Cibersegurança. Projetar com rigor, proteger por princípio, entregar com evidências." width="100%">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
 
 # Emmanuele Majer
 
-**Cibersegurança e segurança OT/ICS | Automação e tecnologia industrial**
+**Especialista em Cibersegurança | Segurança OT/ICS · Automação e tecnologia industrial**
 
 Exploro a interseção entre segurança defensiva e engenharia de software: desenvolver ferramentas práticas, projetar sistemas mais seguros e tornar os controles de segurança compreensíveis, verificáveis e sustentáveis.
 
@@ -96,4 +96,4 @@ Explore meus [repositórios públicos](https://github.com/EmmanueleMajer?tab=rep
 
 ---
 
-*Construir com segurança. Defender com critério.*
+*Projetar com rigor. Proteger por princípio. Entregar com evidências.*

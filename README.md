@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.svg">
-    <img src="./assets/banner.svg" alt="Emmanuele Majer — cybersecurity engineering. Build securely. Defend deliberately." width="100%">
+    <img src="./assets/banner.svg" alt="Emmanuele Majer — Cybersecurity specialist. Design with rigor, protect by principle, deliver with evidence." width="100%">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
 
 # Emmanuele Majer
 
-**Cybersecurity & OT/ICS security | Automation and industrial technology**
+**Cybersecurity specialist | OT/ICS security · Automation and industrial technology**
 
 I explore the intersection of defensive security and software engineering: building practical tools, designing safer systems, and making security controls easier to understand, validate, and maintain.
 
@@ -96,4 +96,4 @@ Explore my [public repositories](https://github.com/EmmanueleMajer?tab=repositor
 
 ---
 
-*Build securely. Defend deliberately.*
+*Design with rigor. Protect by principle. Deliver with evidence.*
