@@ -74,7 +74,7 @@ Il mio obiettivo non è semplicemente installare uno strumento. È definire ciò
 
 | Repository | Contenuto |
 | --- | --- |
-| [**Waterfall**](https://github.com/EmmanueleMajer/Waterfall) | Archivio metodologico e di buone pratiche per la gestione strutturata dei progetti. L'artefatto pubblico attuale è distribuito in formato ZIP. |
+| [**Waterfall**](https://github.com/EmmanueleMajer/Waterfall#comece-por-aqui) | Guida navigabile per fasi alla metodologia e alle buone pratiche di ingegneria, con modelli ed esempi. [PDF per la stampa](https://github.com/EmmanueleMajer/Waterfall/blob/main/docs/Waterfall-Biblia-v1.pdf). |
 | [**CipherHorizon**](https://github.com/EmmanueleMajer/CipherHorizon) | Quiz e minigioco didattico sulla cybersicurezza nel browser, per apprendere ed esercitarsi, non per valutare la sicurezza. |
 
 ### Nota di ricerca

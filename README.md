@@ -74,7 +74,7 @@ My focus is not simply to deploy a tool. It is to define what it should protect,
 
 | Repository | What you will find |
 | --- | --- |
-| [**Waterfall**](https://github.com/EmmanueleMajer/Waterfall) | A methodology and good-practice archive focused on structured project delivery. The current public artifact is distributed as a ZIP. |
+| [**Waterfall**](https://github.com/EmmanueleMajer/Waterfall#comece-por-aqui) | A navigable engineering methodology and good-practice guide with phases, templates and examples. [Printable PDF](https://github.com/EmmanueleMajer/Waterfall/blob/main/docs/Waterfall-Biblia-v1.pdf). |
 | [**CipherHorizon**](https://github.com/EmmanueleMajer/CipherHorizon) | A browser-based educational cybersecurity quiz and minigame. Intended for learning and practice, not security assessment. |
 
 ### Research note
