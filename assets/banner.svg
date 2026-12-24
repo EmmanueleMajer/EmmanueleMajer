@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+ <title id="title">Emmanuele Majer | Security and industrial technology</title>
+ <desc id="description">Cybersecurity engineering, automation and robotics. Dark technical banner with geometric lines, mint and amber accents.</desc>
+ <style>
+ .name { fill:#f6fafc; animation:nameTone 8s ease-in-out infinite; }
+ .halo { opacity:.64; animation:haloPulse 8s ease-in-out infinite; transform-box:fill-box; transform-origin:center;}
+ .scan { animation:scanLine 8s ease-in-out infinite; transform-origin:94px center; }
+ @keyframes nameTone {0%,100%{fill:#f6fafc}50%{fill:#80f4d0}}
+ @keyframes haloPulse {0%,100%{opacity:.64}50%{opacity:.94}}
+ @keyframes scanLine {0%,100%{transform:scaleX(.58)}50%{transform:scaleX(1)}}
+ @media(prefers-reduced-motion:reduce){.name,.halo,.scan{animation:none!important}}
+ </style>
+ <defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#112e38"/></linearGradient>
+ <radialGradient id="a"><stop stop-color="#336c78" stop-opacity=".85"/><stop offset="1" stop-color="#0a1a28" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line"><stop stop-color="#63e6be"/><stop offset=".7" stop-color="#31b9ba"/><stop offset="1" stop-color="#ffaa67"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#90d5db" stroke-opacity=".09"/></pattern>
+ </defs>
+ <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg)" stroke="#40616d" stroke-width="2"/>
+ <rect x="2" y="2" width="1196" height="336" rx="19" fill="url(#grid)"/>
+ <ellipse class="halo" cx="1010" cy="170" rx="260" ry="155" fill="url(#a)" opacity=".64"/>
+ <g transform="translate(945 50)" stroke="#53d8c9" fill="none" stroke-width="2">
+ <path d="M0 50 86 0l86 50v100l-86 50-86-50Z" stroke-opacity=".85"/>
+ <path d="M0 50 86 100l86-50M86 100v100M86 0v100M28 66v67l58 33 58-33V66" stroke-opacity=".46"/>
+ <path d="M86 0v-20M172 150h32l14 14h35M0 150h-30l-20 20h-34" stroke-opacity=".65"/>
+ <circle cx="86" cy="100" r="20" stroke="#73ebd2" fill="#162e3a"/><circle cx="86" cy="100" r="7" fill="#63e6be" stroke="none"/>
+ <circle cx="172" cy="150" r="5" fill="#ffaa67" stroke="none"/><circle cx="0" cy="50" r="4" fill="#63e6be" stroke="none"/>
+ </g>
+ <g font-family="Segoe UI, Arial, sans-serif">
+ <rect x="66" y="40" width="10" height="10" rx="2" fill="#63e6be"/>
+ <text x="88" y="52" fill="#b9e8dc" font-size="17" font-weight="700" letter-spacing="3">SECURITY / ENGINEERING / AUTOMATION</text>
+ <text class="name" x="65" y="130" fill="#f6fafc" font-size="65" font-weight="700" letter-spacing="-1">Emmanuele Majer</text>
+ <text x="67" y="171" fill="#b8d5de" font-size="26">Cybersecurity · OT/ICS · Industrial technology</text>
+ <rect x="67" y="194" width="710" height="4" rx="2" fill="#264650"/>
+ <rect class="scan" x="67" y="194" width="710" height="4" rx="2" fill="url(#line)"/>
+ <text x="67" y="242" fill="#f4f9fa" font-size="28" font-weight="600">Build securely. Defend deliberately.</text>
+ <text x="67" y="281" fill="#76bdc3" font-family="Consolas,monospace" font-size="16">RESEARCH  ·  PYTHON  ·  CUDA  ·  CAD/CAM  ·  ROBOTICS</text>
+ <path d="M67 309h90" stroke="#63e6be" stroke-width="2"/><path d="M165 309h38" stroke="#ffaa67" stroke-width="2"/>
+ </g>
+ </svg>
