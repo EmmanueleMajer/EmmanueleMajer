@@ -70,6 +70,10 @@ Il mio obiettivo non è semplicemente installare uno strumento. È definire ciò
 - **WorldSkills Portugal 2024 — Prototipazione rapida**, partecipazione alla competizione nazionale in rappresentanza del CEFP Braga ([manuale ufficiale del campionato, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). Risultati da me dichiarati: **2º posto nella fase regionale e 6º posto nella fase nazionale (tra i primi dieci)**.
 - **Fiera Agrotec:** partecipazione insieme a LikeWise Pro e Capgemini (partecipazione da me dichiarata, senza implicare affiliazione istituzionale).
 
+## Contributo alla comunità
+
+**Google Maps — Local Guide, livello 6.** Al 24 dicembre 2026: 378 contributi, 2,2 mila punti e 8,7 milioni di visualizzazioni dei miei contributi su Google Maps (dati mostrati nel pannello dei contributi; le visualizzazioni non rappresentano utenti unici).
+
 ## Progetti pubblici selezionati
 
 | Repository | Contenuto |

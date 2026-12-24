@@ -70,6 +70,10 @@ My focus is not simply to deploy a tool. It is to define what it should protect,
 - **WorldSkills Portugal 2024 — Rapid Prototyping**, national competitor representing CEFP Braga ([official national championship handbook, p. 61](https://worldskillsportugal.iefp.pt/wp-content/uploads/2024/11/WSP2024-HANDBOOK-24_FINAL_compressed.pdf#page=63)). My reported results: **2nd place in the regional competition and 6th place nationally (top ten)**.
 - **Agrotec fair:** participation alongside LikeWise Pro and Capgemini (self-reported participation; no formal affiliation implied).
 
+## Community contribution
+
+**Google Maps — Local Guide, Level 6.** As of 24 December 2026: 378 contributions, 2.2K points and 8.7 million views of my Google Maps contributions (as shown in the contribution dashboard; views are not unique viewers).
+
 ## Selected public work
 
 | Repository | What you will find |
